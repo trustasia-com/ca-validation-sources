@@ -121,3 +121,4 @@ Registration Agency,URL,Country,State/Province,Locality,State/Province English,L
 中华人民共和国工业和信息化部,https://www.miit.gov.cn/,CN,,,,,^[a-zA-Z0-9]*$,2026/11/02
 长宁区市场监督管理局,https://www.shcn.gov.cn/scjdglj/,CN,上海市,长宁区,Shanghai,Changning District,^[a-zA-Z0-9]*$,2026/11/17
 济源市事业单位登记管理局,http://www.jysbb.gov.cn/orgs/orgs_bbjg/,CN,河南省,济源市,Henan Province,Jiyuan City,^[a-zA-Z0-9]*$,2026/12/18
+成都高新区市场监督管理局,https://www.cdht.gov.cn/gkml/cdgxjscykfqscjdglj/zfxxgkzn/column-index-1.shtml,CN,四川省,成都高新技术产业开发区,Sichuan Province,Chengdu Hi-Tech Industrial Development Zone,^[a-zA-Z0-9]*$,2026/12/30
